@@ -1,0 +1,161 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,250px);
+    grid-template-rows: 200px 400px;
+    grid-auto-rows: 200px;
+    width: 700px;
+    margin: auto;
+    gap: 10px;
+}
+header{
+    text-align: center;
+    box-shadow: 0 4px 20px #e0e0e0;
+    padding: 10px;
+    background-image: url("https://www.shutterstock.com/image-illustration/digital-painting-abstract-art-colorful-600nw-2629331699.jpg");
+}
+.serchbar{
+    margin-top: 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px #e0e0e0;
+    padding: 10px;
+    margin-bottom: 25px;
+    display: flex;
+}
+.group {
+    display: flex;
+    line-height: 50px;
+    align-items: center;
+    position: relative;
+    max-width: 350px;
+    margin: auto;
+   }
+   .btn{
+    padding: 10px;
+    width: 100px;
+    margin: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-image: linear-gradient(to right, #2b5876 10%, #4e4376 75%, #2b5876 100%);
+}
+   
+   .input {
+    width: 100%;
+    height: 40px;
+    line-height: 28px;
+    padding: 0 1rem;
+    padding-left: 2.5rem;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    outline: none;
+    background-color: #f3f3f4;
+    color: #0d0c22;
+    transition: .3s ease;
+   }
+   
+   .input::placeholder {
+    color: #9e9ea7;
+   }
+   
+   .input:focus, input:hover {
+    outline: none;
+    border-color: rgba(234,76,137,0.4);
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgb(234 76 137 / 10%);
+   }
+   
+   .icon {
+    position: absolute;
+    left: 1rem;
+    fill: #9e9ea7;
+    width: 1rem;
+    height: 1rem;
+   }
+
+
+
+.item{
+    padding: 10px;
+}
+
+.item1,.item2,.item5{
+    box-shadow: 0 4px 20px #000000;
+    background-image: url("https://www.shutterstock.com/image-illustration/digital-painting-abstract-art-colorful-600nw-2629331699.jpg");
+    background-size: cover;
+}
+.item1{
+    background-image: url("https://plus.unsplash.com/premium_photo-1682125164600-e7493508e496?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29sb3JmdWwlMjBhcnR8ZW58MHx8MHx8fDA%3D");
+    background-size: cover;
+}
+.item2{
+    background-image: url("https://i.etsystatic.com/9916411/r/il/30b896/2290900726/il_fullxfull.2290900726_8f8x.jpg");
+    background-size: cover;
+}
+.item3{
+    box-shadow: 0 4px 20px #808080;
+    grid-row: span 2;
+    background-image: url("https://m.media-amazon.com/images/I/61qDSynLkrL._AC_UF894,1000_QL80_.jpg");
+    background-size: cover;
+}
+.item5{
+   background-image: url("https://harmonyarts.com/cdn/shop/products/FAS2300_2.jpg?v=1628958607");
+   background-size: cover;
+}
+
+.item4{
+    box-shadow: 0 4px 20px #808080;
+    grid-row: span 2;
+    grid-column: span 2;
+    background-image: url("https://coloradomtn.edu/wp-content/uploads/2021/07/210728-Pensato-Manickam.jpeg");
+    background-size: cover;
+}
+
+.item6{
+    box-shadow: 0 4px 20px #808080;
+    grid-row: span 2;
+    background-image: url("https://i.pinimg.com/236x/a6/73/27/a67327cadab1267bf83b72293b2381b0.jpg");
+    background-size: cover;
+}
+.item7{
+    box-shadow: 0 1px 20px #808080;
+    grid-column: span 2;
+    background-image: url("https://www.befunky.com/images/prismic/93e13619-bc67-4409-b698-a0df6dab4ae9_hero-photo-to-art-1.jpg?auto=avif,webp&format=jpg&width=896");
+    background-size: cover;
+}
+.item8{
+    box-shadow: 0 4px 20px #808080;
+    grid-row: span 2;
+    background-image: url("https://i.pinimg.com/236x/0d/01/c0/0d01c0241dac47ea1c4d411de92d0f5c.jpg");
+    background-size: cover;
+}
+.item10{
+    box-shadow: 0 4px 20px #808080;
+    grid-row: span 2;
+    background-image: url("https://i.pinimg.com/236x/5b/11/79/5b11796a92f59082d103da698819de50.jpg");
+    background-size: cover;
+}
+.item9{
+    box-shadow: 0 4px 20px #808080;
+    grid-row: span 3;
+    background-image: url("https://i.pinimg.com/564x/d6/52/5b/d6525b287bd1ca71cc485a753abf98fa.jpg");
+    background-size: cover;
+}
+footer{
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    padding: 10px;
+    margin: 10px;
+    background-image: url("https://www.shutterstock.com/image-illustration/digital-painting-abstract-art-colorful-600nw-2629331699.jpg");
+    background-size: cover;
+}
+body{
+    background-color: rgba(177, 177, 177,0.6);
+}
