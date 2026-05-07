@@ -81,7 +81,13 @@ header{
 
 
 .item{
-    padding: 10px;
+    .item{ border-radius: 20px;
+         background-size: cover; 
+         background-position: center; 
+         transition: 0.4s; cursor: pointer; 
+         position: relative; overflow: hidden;
+         box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+         }
 }
 
 .item1,.item2,.item5{
